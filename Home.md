@@ -6,3 +6,21 @@
 - `hunger` Set, add, or query the food, saturation, or exhaustion of a player
 - `name` Change the name of a item or entity
 - `setowner` Set the owner of a pet
+
+## Wiki Syntax
+
+
+
+| Syntax              | Meaning                                                        |
+|---------------------|----------------------------------------------------------------|
+| `plain text`        | Enter this literally, exactly as shown.                        |
+| `\<argumentsName\>` | An argument that should be replaced with an appropriate value. |
+| `[entry]`           | This entry is optional.                                        |
+| `(entry\|entry)`    | (Required) Pick one of the entries that is shown.              |
+| `[entry\|entry]`    | (Optional) Pick one of the entries that is shown.              |
+| `ellipsis ...`      | Another sub-command is required.                               |
+
+
+
+
+This is from the [official Minecraft wiki](https://minecraft.fandom.com/wiki/Commands)
