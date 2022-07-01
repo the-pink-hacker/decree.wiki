@@ -1,6 +1,6 @@
 # Health
 
-changes or queries an entity's health.
+Changes or queries an entity's health.
 
 ## Syntax
 
