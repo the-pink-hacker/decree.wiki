@@ -4,6 +4,6 @@ Changes or queries an entity's health.
 
 ## Syntax
 
-`health (add|set) <targets: entities> <health: float>`
+`health (add|set) [<targets: entities>] <health: float>`
 
-`health query <target: entity>`
+`health query [<target: entity>]`
