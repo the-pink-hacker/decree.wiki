@@ -6,7 +6,7 @@
 - /[[hunger|Hunger-Command]] Set, add, or query the food, saturation, or exhaustion of a player.
 - /[[name|Name-Command]] Change the name of a item or entity.
 - /[[setowner|Set-Owner-Command]] Set the owner of a pet.
-- /[[clearspawnpoint|Clear-Spawn-Point]] Clear players' spawnpoint
+- /[[clearspawnpoint|Clear-Spawn-Point-Command]] Clear players' spawnpoint
 
 ## Aliases
 
