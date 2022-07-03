@@ -26,7 +26,4 @@
 | `[entry\|entry]`        | (Optional) Pick one of the entries that is shown.              |
 | `ellipsis ...`          | Another sub-command is required.                               |
 
-
-
-
-This is from the [official Minecraft wiki](https://minecraft.fandom.com/wiki/Commands)
+This is a modified version of the one on the [official Minecraft wiki](https://minecraft.fandom.com/wiki/Commands)
