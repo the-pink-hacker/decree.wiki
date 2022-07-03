@@ -2,4 +2,4 @@
 
 ## Usage
 
-`setowner <pets: entities> <player: player>`
+`setowner <pets: entities> [<player: player>]`
