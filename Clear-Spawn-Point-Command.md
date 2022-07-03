@@ -4,4 +4,4 @@ Clears player's spawnpoint
 
 ## Syntax
 
-`clearspawnpoint <targets: players>`
+`clearspawnpoint [<targets: players>]`
