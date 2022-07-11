@@ -13,6 +13,7 @@
 - /food -> /hunger
 - /hp -> health
 - /tame -> setowner
+- /mount -> ride
 
 ## Wiki Syntax
 
